@@ -1,4 +1,4 @@
-![Profile Banner](assets/profile-banner.png)
+![Profile Banner](profile-banner.png)
 
 # Hey, I'm Rishi 👋
 
