@@ -1,3 +1,5 @@
+![Profile Banner](assets/profile-banner.png)
+
 # Hey, I'm Rishi 👋
 
 ### Computer Engineering Student | Python Developer | Exploring AI/ML
