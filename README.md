@@ -10,26 +10,27 @@ Currently focused on Python, backend development, and expanding my knowledge of 
 
 ---
 
-### 🛠️ Technologies & Tools
+### 🛠️ Tech Stack
 
 **Languages**
+ 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+**Backend & Databases**
 
-**Backend & Database**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-333333?style=flat-square)
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-333333?style=for-the-badge)
+**Developer Tools**
 
-**Tools**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+**Currently Exploring**
 
----
-
+Python-based AI/ML · Backend Engineering · Data Structures & Algorithms
 ### 🚀 Featured Project
 
 #### [Terminal Chat](https://github.com/chandwanirishi1212/terminal-chat)
